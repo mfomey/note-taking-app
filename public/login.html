@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>Note App</title>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./css/styles.css" />
+</head>
+
+<body>
+    <div id="app">
+        <img src="note-mon-logo.jpg" alt="Note Mon Logo" width="200" height="200">
+        <h2>Register</h2>
+        <div id="register-form-container">
+            <form id="register-form">
+                <input type="text" id="register-username" placeholder="Enter your username here..." required />
+                <input type="password" id="register-password" placeholder="Enter your password here..." required />
+                <button type="submit">Register</button>
+            </form>
+        </div>
+
+        <h2>Login</h2>
+        <div id="login-form-container">
+            <form id="login-form">
+                <input type="text" id="login-username" placeholder="Enter your username here..." required />
+                <input type="password" id="login-password" placeholder="Enter your password here..." required />
+                <button type="submit">Login</button>
+            </form>
+        </div><br>
+
+        <div id="error-container">
+            <!-- Placeholder for error -->
+        </div>
+    </div>
+    <script src="./js/login.js"></script>
+</body>
+
+</html>

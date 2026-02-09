@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>Note App</title>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./css/styles.css" />
+</head>
+
+<body>
+    <div id="app">
+        <img src="note-mon-logo.jpg" alt="Note Mon Logo" width="200" height="200"><br>
+
+        <button id="logout-button">Logout</button>
+        <button id="change-password-button">Change Password</button>
+
+        <div id="note-list-container">
+            <h2>My Notes</h2>
+            <ul id="noteList">
+                <!-- List of notes display here -->
+            </ul>
+        </div>
+        <div id="note-form-container">
+            <h2>Add/Edit Note</h2>
+            <form id="note-form">
+                <label>Title: </label>
+                <input type="text" id="note-title" placeholder="Enter your note title here..." required />
+                <label>Description: </label>
+                <textarea id="note-description" placeholder="Enter your note here..."
+                    required></textarea>
+                <button type="submit">Submit</button>
+            </form>
+        </div>
+    </div>
+    <script src="./js/note.js"></script>
+</body>
+
+</html>
